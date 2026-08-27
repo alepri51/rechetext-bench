@@ -1,0 +1,12 @@
+{
+  "source": "golos_test",
+  "title": "Golos test (SberDevices)",
+  "license": "переработка CC-BY-SA-4.0 под право РФ",
+  "attribution": "Golos dataset, SberDevices",
+  "records_taken": 399,
+  "sha256": {
+    "bond005__sberdevices_golos_10h_crowd-test-0.parquet": "cc1e46f46d1cd840f13ae17e127513a1baf034b1ebd540fcdc7f25830dc01aeb",
+    "bond005__sberdevices_golos_10h_crowd-test-1.parquet": "eab9a9f0204b2d31e1a6089918f381903f5b0f83dddcafcc548318211988db79",
+    "bond005__sberdevices_golos_100h_farfield-test-0.parquet": "241c92b98e67a8f2e30a863f84bd176f74e724c68eea17deb1da0428bce6e335"
+  }
+}

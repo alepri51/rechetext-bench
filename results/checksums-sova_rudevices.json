@@ -1,0 +1,10 @@
+{
+  "source": "sova_rudevices",
+  "title": "SOVA Dataset — RuDevices",
+  "license": "CC-BY-4.0",
+  "attribution": "SOVA Dataset (RuDevices), CC BY 4.0",
+  "records_taken": 400,
+  "sha256": {
+    "bond005__sova_rudevices-test-0.parquet": "3971c7959afba79fb81bfa6b11e2edb4aca6f026a42bed6d69fb65d60e2159d6"
+  }
+}

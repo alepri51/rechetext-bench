@@ -1,0 +1,10 @@
+{
+  "source": "ruls",
+  "title": "Russian LibriSpeech (RuLS)",
+  "license": "CC-BY-4.0",
+  "attribution": "Russian LibriSpeech, CC BY 4.0",
+  "records_taken": 400,
+  "sha256": {
+    "istupakov__russian_librispeech-test-0.parquet": "1b35ad3cf42481a81ac5f9b69ea8533923ae79b12dc5f005173401b5c08445d1"
+  }
+}

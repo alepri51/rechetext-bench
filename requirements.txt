@@ -1,0 +1,8 @@
+# Окружение бенчмарка. Ставится в отдельный venv, чтобы не смешиваться с ядром:
+#   python -m venv bench/.venv
+#   bench/.venv/Scripts/python.exe -m pip install -r bench/requirements.txt
+jiwer==4.0.0             # WER и CER; самописный счётчик не берём — к нему будут вопросы
+huggingface_hub==1.28.0  # тестовые части наборов лежат на HF
+pyarrow==25.0.1          # чтение parquet без установки datasets целиком
+soundfile==0.14.0        # проверка длительности и частоты локальных файлов
+requests==2.34.2         # обращения к ядру и к API наборов
