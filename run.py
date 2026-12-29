@@ -4,7 +4,7 @@
     bench/.venv/Scripts/python.exe bench/run.py \
         --manifest bench/data/common_voice_25_ru/test.jsonl \
         --dataset common_voice_25_ru --slice clean_read \
-        --model v3_e2e_rnnt --out bench/data/hyp/cv-rnnt.jsonl
+        --model v4_rnnt --out bench/data/hyp/cv-rnnt.jsonl
 
 Три решения, важные для достоверности цифр.
 
@@ -87,7 +87,7 @@ def main() -> int:
     ap.add_argument('--slice', required=True, dest='slice_name', help='clean_read | spontaneous | telephony')
     ap.add_argument('--out', required=True)
     ap.add_argument('--core', default=CORE_DEFAULT)
-    ap.add_argument('--model', default='v3_e2e_rnnt')
+    ap.add_argument('--model', default='v4_rnnt')
     ap.add_argument('--device', default='cpu', help='на чём считает ядро — уходит в отчёт')
     ap.add_argument('--system', default=None, help='имя системы в отчёте, по умолчанию модель ядра')
     ap.add_argument('--limit', type=int, default=0, help='ограничить число записей')
